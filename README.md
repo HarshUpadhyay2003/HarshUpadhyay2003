@@ -10,8 +10,6 @@
   </a>
   <a href="https://ssrn.com/abstract=5785922">
     <img src="https://img.shields.io/badge/Scopus_Publication-FF6B00?style=flat&logo=elsevier&logoColor=white" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=HarshUpadhyay2003&style=flat&color=grey" />
 </p>
 
 ---
