@@ -24,10 +24,12 @@ Published researcher · 3 production-deployed AI systems · Open to AI Engineer 
 
 | Project | What it does | Stack | Live |
 |---------|-------------|-------|------|
+| [**CraveAI**](https://github.com/HarshUpadhyay2003/swiggy-agent) | From Craving to Checkout, One Conversation. | FastAPI · React · Groq (Llama) · Vite | [Live](https://swiggy-agent.vercel.app) |
+| [**RepoPilot**](https://github.com/HarshUpadhyay2003/RepoPilot) | From Repository to First Contribution — Powered by AI. | FastAPI · LangChain · Vector DB · React | [Live](https://repo-guide-ai.vercel.app/)  |
 | [**GeoLLM**](https://github.com/HarshUpadhyay2003/geo-llm) | Natural language → satellite analytics (NDVI, LST, LULC, flood mapping) | FastAPI · GEE · FAISS · Redis · Next.js | [demo](https://geo-llm-eosin.vercel.app) |
-| [**HallucinationHunter**](https://github.com/HarshUpadhyay2003/HallucinationHunter-Woodpecker) | Training-free hallucination detection for multimodal LLMs (+30.6% POPE accuracy, 4× faster inference) | BLIP-2 · GroundingDINO · CLIP · PyTorch | — |
-| [**Swiggy AI Copilot**](https://github.com/HarshUpadhyay2003/swiggy-agent) | Conversational food ordering with natural language cart management and meal planning | FastAPI · Groq (Llama) · React · Vite | [demo](https://swiggy-agent.vercel.app) |
-| [**YOLO-ResNet50**](https://github.com/HarshUpadhyay2003/YOLO_research) | Rotated bounding box detection for aerial imagery — 7.4% mAP gain on DOTA v1.5 | PyTorch · YOLOv5 · Albumentations | — |
+| [**YOLO-ResNet50**](https://github.com/HarshUpadhyay2003/YOLO_research) | Rotated bounding box detection for aerial imagery — 7.4% mAP gain on DOTA v1.5 | PyTorch · YOLOv5 · Albumentations | [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5785922) |
+
+---
 
 ---
 
