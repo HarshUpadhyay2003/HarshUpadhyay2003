@@ -14,7 +14,7 @@
 
 ---
 
-Final-year B.E. CSE (AI & ML) student at Chandigarh University (2026, 8.21/10 CGPA).  
+CSE (AI & ML) graduate from Chandigarh University (2026, 8.21/10 CGPA).  
 I build end-to-end AI systems — from research benchmarks to deployed products.  
 Published researcher · 3 production-deployed AI systems · Open to AI Engineer / ML Engineer roles.
 
